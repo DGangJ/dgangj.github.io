@@ -82,6 +82,14 @@ section > .wrap > p.intro { color: var(--label); max-width: 62ch; margin: 0 0 40
 .card h3 { font-family: var(--dot); font-weight: 400; font-size: 30px; margin: 0; color: var(--accent); }
 .card p { color: var(--label); margin: 0; flex: 1; }
 
+.lab { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.labitem { margin: 0; border: 1px solid var(--stroke); background: var(--panel); display: flex; flex-direction: column; }
+.labitem .clip { background: #000; border-bottom: 1px solid var(--stroke); }
+.labitem img { display: block; width: 100%; height: auto; }
+.labitem figcaption { border: 0; padding: 22px 24px 26px; color: var(--label); font-size: 14px; }
+.labitem h3 { font-family: var(--dot); font-weight: 400; font-size: 24px; margin: 0 0 8px; color: var(--accent); }
+.labitem p { margin: 0; }
+
 .doc { max-width: 72ch; padding: 64px 24px; margin: 0 auto; }
 .doc h1 { font-family: var(--dot); font-weight: 400; font-size: 40px; text-transform: uppercase; margin: 0 0 8px; }
 .doc h2 { font-family: var(--dot); font-weight: 400; font-size: 22px; text-transform: uppercase; margin: 40px 0 8px; }
@@ -94,6 +102,7 @@ footer a { color: var(--label); }
 
 @media (max-width: 800px) {
   .split, .split.rev, .plans { grid-template-columns: 1fr; }
+  .lab { grid-template-columns: 1fr; max-width: 420px; }
   .split.rev > :first-child { order: 0; }
   header.top nav a { margin-left: 14px; }
   .hero { padding-top: 56px; }
