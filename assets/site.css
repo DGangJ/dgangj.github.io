@@ -50,6 +50,9 @@ section > .wrap > p.intro { color: var(--label); max-width: 62ch; margin: 0 0 40
 .split.rev { grid-template-columns: 1.4fr 1fr; }
 .split.rev > :first-child { order: 2; }
 .split .shot { margin: 0; }
+.shot.portrait { max-width: 400px; width: 100%; justify-self: center; }
+.hero.split { align-items: center; }
+.hero.split .shot.portrait { max-width: 340px; }
 
 .bars { display: grid; gap: 22px; max-width: 640px; }
 .bar .row { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
@@ -88,7 +91,9 @@ section > .wrap > p.intro { color: var(--label); max-width: 62ch; margin: 0 0 40
 .labitem img { display: block; width: 100%; height: auto; }
 .labitem figcaption { border: 0; padding: 22px 24px 26px; color: var(--label); font-size: 14px; }
 .labitem h3 { font-family: var(--dot); font-weight: 400; font-size: 24px; margin: 0 0 8px; color: var(--accent); }
-.labitem p { margin: 0; }
+.labitem p { margin: 0 0 18px; }
+.labitem figcaption { display: flex; flex-direction: column; flex: 1; }
+.labitem .btn { margin-top: auto; align-self: flex-start; }
 
 .doc { max-width: 72ch; padding: 64px 24px; margin: 0 auto; }
 .doc h1 { font-family: var(--dot); font-weight: 400; font-size: 40px; text-transform: uppercase; margin: 0 0 8px; }
