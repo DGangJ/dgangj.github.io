@@ -26,7 +26,7 @@ header.top .brand { font-family: var(--dot); color: var(--ice); font-size: 20px;
 header.top nav a { color: var(--label); margin-left: 24px; font-size: 14px; }
 header.top nav a:hover { color: var(--ice); text-decoration: none; }
 
-.hero { padding: 96px 0 56px; }
+.hero { padding: 96px 24px 56px; }
 .hero h1 { font-family: var(--dot); font-weight: 400; font-size: clamp(48px, 9vw, 104px); line-height: 1; margin: 0 0 20px; color: var(--accent); letter-spacing: .04em; }
 .hero .lede { font-family: var(--dot); font-size: clamp(20px, 3vw, 30px); line-height: 1.3; margin: 0 0 28px; text-transform: uppercase; }
 .hero p.sub { color: var(--label); max-width: 60ch; margin: 0 0 32px; }
