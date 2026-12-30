@@ -109,7 +109,16 @@ footer a { color: var(--label); }
   .split, .split.rev, .plans { grid-template-columns: 1fr; }
   .lab { grid-template-columns: 1fr; max-width: 420px; }
   .split.rev > :first-child { order: 0; }
-  header.top nav a { margin-left: 14px; }
+  header.top nav a { margin-left: 10px; font-size: 13px; }
   .hero { padding-top: 56px; }
 }
 @media (prefers-reduced-motion: no-preference) { .btn { transition: filter .15s; } }
+
+/* "Soon" figures (radio page) */
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 24px; }
+.shots .shot { margin: 0; }
+.shot.soon { position: relative; border-color: var(--accent); }
+.shot.soon::before { content: "Soon"; position: absolute; top: -29px; right: -1px; background: var(--accent); color: #010101; font: 20px/28px var(--dot); letter-spacing: .08em; text-transform: uppercase; padding: 0 12px; }
+@media (max-width: 800px) { .shots { grid-template-columns: 1fr; } }
+.grid.three { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.hero.split h1.long { margin-top: 12px; font-size: clamp(44px, 6vw, 68px); }

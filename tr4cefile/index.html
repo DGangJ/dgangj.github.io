@@ -14,15 +14,15 @@
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="../">TR4CE</a>
-  <nav><a href="#features">Features</a><a href="#speed">Speed</a><a href="#supporter">Supporter</a><a href="privacy.html">Privacy</a></nav>
+  <nav><a href="#features">Features</a><a href="#new">New</a><a href="#speed">Speed</a><a href="#supporter">Supporter</a><a href="privacy.html">Privacy</a></nav>
 </div></header>
 
 <main>
 <div class="wrap hero">
-  <span class="tag">v0.17 · Windows 10/11</span>
+  <span class="tag">v0.21 · Windows 10/11</span>
   <h1>TR4CEFile</h1>
   <p class="lede">A file manager for Windows.<br>In dots.</p>
-  <p class="sub">Fast, light and keyboard first, with dark, light and hybrid themes drawn on a dot grid. Tabs, dual pane, an inspector for audio, video, PDF and archives, and the full Windows right-click menu, nothing missing.</p>
+  <p class="sub">Fast, light and keyboard first, with dark, light and hybrid themes drawn on a dot grid. Tabs, dual pane, an inspector for audio, video, PDF and archives, and the full Windows right-click menu, now with search and favourites.</p>
   <div class="actions">
     <!-- When the app is live: https://apps.microsoft.com/detail/9MZLRKKTMN92, "Get it free · Microsoft Store" -->
     <a class="btn primary" href="#get" id="store-link">Coming soon · Microsoft Store</a>
@@ -44,6 +44,53 @@
     <div><h3>NAS &amp; cloud</h3><p>Network shares, OneDrive and Google Drive side by side. Mounted ISO and VHD drives show up too.</p></div>
     <div><h3>Your folders</h3><p>One switch makes TR4CEFile open your folders everywhere in Windows. One switch gives them back. Tip: pin it to the taskbar and open it with Win+1.</p></div>
   </div>
+</div></section>
+
+<section id="new"><div class="wrap">
+  <h2>New in <span class="accent">0.21.</span></h2>
+  <p class="intro">What was added between 0.17 and 0.21.</p>
+  <div class="grid">
+    <div><h3>File by file</h3><p>Copy a folder onto one with the same name and choose, for each duplicate, which version stays.</p></div>
+    <div><h3>Folder inspector</h3><p>Select a folder or several items: total size, what is inside by type, pictures and recent changes.</p></div>
+    <div><h3>Menu with search</h3><p>Right-click and type to find a command. Star the ones you use, the rest waits under Other apps.</p></div>
+    <div><h3>Image basics</h3><p>Rotate and flip without quality loss, or save a resized copy next to the original.</p></div>
+    <div><h3>Properties &amp; hashes</h3><p>Its own Properties window, with MD5, SHA-1 and SHA-256 to copy or compare.</p></div>
+    <div><h3>Faster small files</h3><p>A copy engine made for folders with thousands of small files, between local disks.</p></div>
+    <div><h3>USB, phone, cloud</h3><p>Eject a USB drive from the sidebar. OneDrive and your phone are there too.</p></div>
+    <div><h3>Says what went wrong</h3><p>Errors show the reason, and protected folders ask for admin permission instead of giving up.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap split">
+  <div>
+    <h2>Two folders, <span class="accent">one choice each.</span></h2>
+    <p class="muted">When folders meet, TR4CEFile lists every duplicate side by side, with size and date, and marks the newer and the larger one. Pick one by one, or keep all the newest.</p>
+  </div>
+  <figure class="shot"><img src="assets/shot-merge.webp" alt="Compare files window: four duplicate pictures, incoming and existing versions side by side" width="1448" height="907" loading="lazy"><figcaption>Merging two folders. App shown in Portuguese, English included.</figcaption></figure>
+</div></section>
+
+<section><div class="wrap split rev">
+  <div>
+    <h2>Look inside <span class="accent">without opening.</span></h2>
+    <p class="muted">Select a folder and the inspector adds it up: size, file types drawn as dot bars, and what changed recently. Picture folders show their pictures.</p>
+  </div>
+  <figure class="shot"><img src="assets/shot-folder.webp" alt="Inspector showing the size, file types and recent changes of a folder" width="1448" height="907" loading="lazy"><figcaption>Folder inspector.</figcaption></figure>
+</div></section>
+
+<section><div class="wrap split">
+  <div>
+    <h2>Your menu, <span class="accent">your order.</span></h2>
+    <p class="muted">Type to search the right-click menu, star your favourites, and keep the entries from other apps in one group. Everything still comes from Windows.</p>
+  </div>
+  <figure class="shot"><img src="assets/shot-menu.webp" alt="Right-click menu with a search box, main commands and an Other apps group" width="1448" height="907" loading="lazy"><figcaption>Right-click menu with search.</figcaption></figure>
+</div></section>
+
+<section><div class="wrap split rev">
+  <div>
+    <h2>Resize it <span class="accent">right there.</span></h2>
+    <p class="muted">Set a width, a percentage or 1920 px and save a copy next to the original. Rotate and flip sit under the preview.</p>
+  </div>
+  <figure class="shot"><img src="assets/shot-resize.webp" alt="Resize dialog with percentage presets, width, height and the name of the copy" width="1466" height="916" loading="lazy"><figcaption>Resize saves a copy.</figcaption></figure>
 </div></section>
 
 <section><div class="wrap split">
@@ -100,7 +147,11 @@
     <div class="bar us"><div class="row"><span>Key press to context menu · TR4CEFile</span><span class="val">64 ms</span></div><div class="track"><div class="fill" style="width:10%"></div></div></div>
     <div class="bar"><div class="row"><span>Another fast file manager</span><span class="val">664 ms</span></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
   </div>
-  <p class="note">Measured with TR4CEFile 0.14 on one Windows 11 laptop: median of 3 alternating runs, same folder, same disk. Private RAM. 0 ms of CPU while idle.</p>
+  <div class="bars" style="margin-top:48px">
+    <div class="bar us"><div class="row"><span>Copy 10,000 small files · TR4CEFile</span><span class="val">3.6 s</span></div><div class="track"><div class="fill" style="width:7%"></div></div></div>
+    <div class="bar"><div class="row"><span>Same copy with the Windows engine</span><span class="val">51 s</span></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+  </div>
+  <p class="note">Folder, RAM and menu measured with TR4CEFile 0.14 on one Windows 11 laptop: median of 3 alternating runs, same folder, same disk. Private RAM. 0 ms of CPU while idle. Copy measured with 0.19: 10,000 files of 4 KB between folders on local disks. Network, cloud and phone copies use the Windows engine.</p>
 </div></section>
 
 <section id="supporter"><div class="wrap">

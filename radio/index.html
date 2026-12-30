@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TR4CEPIL0T: dot-matrix telemetry for EdgeTX and Ethos radios</title>
+<meta name="description" content="Free, open source dot-matrix screens for EdgeTX and Ethos colour radios: stick trails, telemetry, GPS flight trace, crash finder, sim mode and a lost quad locator.">
+<meta property="og:title" content="TR4CEPIL0T: dot-matrix telemetry for EdgeTX and Ethos radios">
+<meta property="og:description" content="Free, open source dot-matrix screens for EdgeTX and Ethos colour radios: stick trails, telemetry, GPS flight trace, crash finder, sim mode and a lost quad locator.">
+<meta property="og:image" content="https://dgangj.github.io/radio/assets/trails.webp">
+<link rel="icon" href="../assets/icon-32.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../">TR4CE</a>
+  <nav><a href="#features">Features</a><a href="#radios">Radios</a><a href="#soon">Soon</a><a href="https://github.com/DGangJ/TR4CEPIL0T">GitHub</a></nav>
+</div></header>
+
+<main>
+<div class="wrap hero split">
+  <div>
+    <span class="tag">v1.4 · EdgeTX 2.11+ · Ethos beta</span>
+    <h1 class="long">TR4CEPIL0T</h1>
+    <p class="lede">Your radio.<br>In dots.</p>
+    <p class="sub">Dot-matrix flight screens for colour radios: stick trails, telemetry, a GPS trace of your last flights, a sim mode and a lost quad locator. Free and open source (GPL-3.0).</p>
+    <div class="actions"><a class="btn primary" href="https://github.com/DGangJ/TR4CEPIL0T/releases/latest">Download</a><a class="btn ghost" href="https://github.com/DGangJ/TR4CEPIL0T">GitHub</a></div>
+  </div>
+  <figure class="shot"><img src="assets/trails.webp" alt="TPTrails screen: stick trails, link quality, battery, flight mode, satellites and flight time" width="960" height="640"><figcaption>TPTrails, TX15 layout. Sample data.</figcaption></figure>
+</div>
+
+<section><div class="wrap split">
+  <div>
+    <h2>Lost it? <span class="accent">Walk closer.</span></h2>
+    <p class="muted">New in 1.4. The TR4CE Locator reads the ExpressLRS signal of your quad, no GPS needed. The screen says CLOSER or AWAY, the beeps get faster and higher as the signal grows, and PEAK keeps the best reading. The quad has to be powered and sending telemetry.</p>
+  </div>
+  <figure class="shot"><img src="assets/locator.webp" alt="TR4CE Locator: signal arc, CLOSER trend, signal percentage and peak" width="960" height="640" loading="lazy"><figcaption>TR4CE Locator, in SYS &gt; Tools.</figcaption></figure>
+</div></section>
+
+<section><div class="wrap split rev">
+  <div>
+    <h2>Crashed? <span class="accent">Scan the code.</span></h2>
+    <p class="muted">With GPS on board, TPTrace draws your last three flights. If the link drops, the crash finder shows the last position, its distance and direction from home, and a QR code that opens it in Google Maps on your phone.</p>
+  </div>
+  <figure class="shot"><img src="assets/crash.webp" alt="TPTrace crash finder: flight path, last fix from home and a QR code" width="960" height="640" loading="lazy"><figcaption>TPTrace crash finder. Sample flight.</figcaption></figure>
+</div></section>
+
+<section><div class="wrap split">
+  <div>
+    <h2>Simulator day? <span class="accent">Fly a pixel quad.</span></h2>
+    <p class="muted">TPSim turns the radio screen into a small 3D quad that follows your sticks, with an Acro option for free flips and a virtual pack timer.</p>
+  </div>
+  <figure class="shot"><img src="assets/sim.webp" alt="TPSim: a dot-matrix quad rolling, diving and yawing with the sticks" width="480" height="320" loading="lazy"><figcaption>TPSim, sim mode.</figcaption></figure>
+</div></section>
+
+<section><div class="wrap split rev">
+  <div>
+    <h2>Every input <span class="accent">on one page.</span></h2>
+    <p class="muted">TPInputs shows sticks, pots and switches next to the telemetry: power, SNR, downlink, current, used mAh and cell voltage.</p>
+  </div>
+  <figure class="shot"><img src="assets/inputs.webp" alt="TPInputs: sticks, pots, switches and telemetry values" width="960" height="640" loading="lazy"><figcaption>TPInputs.</figcaption></figure>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <h2>In <span class="accent">short.</span></h2>
+  <div class="grid"><div><h3>4 widgets</h3><p>TPTrails, TPInputs, TPTrace and TPSim.</p></div><div><h3>Locator</h3><p>Find a powered quad by its ELRS signal.</p></div><div><h3>Crash finder</h3><p>Last GPS position with a QR code for Google Maps.</p></div><div><h3>Flight trace</h3><p>GPS track of the last three flights.</p></div><div><h3>Theme &amp; splash</h3><p>Colours, icons and a boot screen to match.</p></div><div><h3>LED effects</h3><p>Ten effects for the stick rings, TX15 only.</p></div><div><h3>Sounds</h3><p>For arming, flight modes, battery and link alerts.</p></div><div><h3>Open source</h3><p>GPL-3.0. Read it, change it, share it.</p></div></div>
+</div></section>
+
+<section id="radios"><div class="wrap">
+  <h2>One pack <span class="accent">per screen.</span></h2>
+  <p class="intro">Pick the zip for your radio, copy it to the SD card and choose the TR4CEPIL0T theme. Needs EdgeTX 2.11 or newer.</p>
+  <div class="grid three"><div><h3>TX15</h3><p>RadioMaster TX15 and TX15 Max, with LED ring effects.</p></div><div><h3>480 x 320</h3><p>GX15, T15 family, T22, PL18 family, ST16.</p></div><div><h3>480 x 272</h3><p>TX16S and MkII, V15, V16, T16, T18, X10, X12S, Commando 14, F16, H17.</p></div><div><h3>320 x 240</h3><p>PA01 and V12.</p></div><div><h3>800 x 480</h3><p>TX16S MK3.</p></div><div><h3>FrSky Ethos</h3><p>Version 1.2.0, in beta.</p></div></div>
+  <p class="note">Tested on a TX15. The other screen sizes were checked in simulation: if something looks off on your radio, <a href="https://github.com/DGangJ/TR4CEPIL0T/issues">open an issue</a>.</p>
+</div></section>
+
+<section id="soon"><div class="wrap">
+  <h2>Next: <span class="accent">Rates &amp; PIDs.</span></h2>
+  <p class="intro">Tune Betaflight from the radio: rates, throttle, filters and PIDs, read from the flight controller over the ELRS link. Try a filter or PID change before you save it. Editing locks while the quad is armed.</p>
+  <div class="shots">
+    <figure class="shot soon"><img src="assets/rates.webp" alt="Rates page with rate curves for roll, pitch and yaw. Coming soon" width="960" height="640" loading="lazy"><figcaption>Rates.</figcaption></figure>
+    <figure class="shot soon"><img src="assets/pids.webp" alt="PIDs page with a master multiplier and P, I, D and FF values. Coming soon" width="960" height="640" loading="lazy"><figcaption>PIDs.</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="elrs"><div class="wrap split rev">
+  <div>
+    <h2>And an extra: <span class="accent">ELRS.</span></h2>
+    <p class="muted">Planned for after Rates &amp; PIDs: the ExpressLRS settings in the same dot-matrix style. Packet rate, power, telemetry ratio and bind, with a clear step before anything is saved.</p>
+    <p class="note">Based on the ExpressLRS Lua script and SQ ExpressLRS by Squadding Quads. Preview, it may still change.</p>
+  </div>
+  <figure class="shot soon"><img src="assets/elrs.webp" alt="TR4CE ELRS: packet rate, max power, telemetry ratio and bind. Coming soon" width="960" height="640" loading="lazy"><figcaption>TR4CE ELRS.</figcaption></figure>
+</div></section>
+
+<section id="get"><div class="wrap">
+  <h2>Get <span class="accent">TR4CEPIL0T.</span></h2>
+  <p class="intro">Free, with install steps in the README. If it earns a place on your radio, a coffee helps the next version.</p>
+  <div class="actions"><a class="btn primary" href="https://github.com/DGangJ/TR4CEPIL0T/releases/latest">Download</a><a class="btn ghost" href="https://github.com/DGangJ/TR4CEPIL0T">GitHub</a><a class="btn ghost" href="https://ko-fi.com/tr4cepil0t">Ko-fi</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>TR4CEPIL0T · made by Ivan Santos (iBass&amp;FPV) · Portugal</span>
+  <span><a href="https://github.com/DGangJ/TR4CEPIL0T/issues">Issues</a> · <a href="https://ko-fi.com/tr4cepil0t">Ko-fi</a> · <a href="mailto:dgangj@gmail.com">Contact</a> · <a href="../">TR4CE</a></span>
+</div></footer>
+</body>
+</html>
